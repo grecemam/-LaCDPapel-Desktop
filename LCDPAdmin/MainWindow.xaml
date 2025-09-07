@@ -1,0 +1,39 @@
+﻿<Window x:Class="LCDPAdmin.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Auth" Height="531" Width="855" FontSize="16" Loaded="Window_Loaded">
+    
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+
+            <RowDefinition Height="111*"/>
+            <RowDefinition Height="67*"/>
+            <RowDefinition Height="76*"/>
+            <RowDefinition Height="180*"/>
+        </Grid.RowDefinitions>
+        <MediaElement x:Name="backgroundMediaElement" UnloadedBehavior="Manual" Source="Assets/auth.gif" Stretch="UniformToFill" Grid.RowSpan="4" Visibility="Visible" MediaEnded="backgroundMediaElement_MediaEnded_1" MediaOpened="backgroundMediaElement_MediaOpened_1"  />
+                <Border CornerRadius="15" Background="#B2000000" Margin="253,59,253,60" Grid.RowSpan="4">
+            
+        </Border>
+        <TextBlock TextWrapping="Wrap" Foreground="White" Style="{StaticResource CustomFont}" FontSize="27"  Height="38" VerticalAlignment="Top" HorizontalAlignment="Center" Margin="0,63,0,0" Width="200"><Run Language="ru-ru" Text="АВТОРИЗАЦИЯ"/></TextBlock>
+        <TextBox x:Name="email_tbx" Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                 materialDesign:HintAssist.Foreground="White"
+                 materialDesign:TextFieldAssist.UnderlineBrush="White"
+                 materialDesign:HintAssist.Hint="EMAIL"  Margin="264,0,264,0" TextWrapping="Wrap" Foreground="White" BorderBrush="#89FFFFFF" FontSize="18" Grid.Row="1" Height="57" VerticalAlignment="Center"/>
+        <PasswordBox x:Name="password_tbx" materialDesign:HintAssist.Hint="PASSWORD" 
+                     Style="{StaticResource MaterialDesignFloatingHintPasswordBox}"
+                     materialDesign:HintAssist.Foreground="White"
+                     materialDesign:TextFieldAssist.UnderlineBrush="White"
+                     Margin="264,0,264,0" Foreground="White" BorderBrush="#89FFFFFF" FontSize="18" Grid.Row="2" Height="56" VerticalAlignment="Center"/>
+        <Button x:Name="Sign_in_btn" Content="ВОЙТИ" Background="#00000000" FontFamily="Candara Light" FontSize="18" BorderBrush="White"  Cursor="Hand" Margin="271,34,271,0" RenderTransformOrigin="0.557,0.43" Grid.Row="3" Height="44" VerticalAlignment="Top" Click="Sign_in_btn_Click"  />
+
+
+    </Grid>
+</Window>
